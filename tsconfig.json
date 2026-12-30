@@ -1,6 +1,3 @@
-- private: true evita la pubblicazione accidentale del pacchetto su npm. Non influisce sulla visibilità del repository GitHub.
-2. Configurazione di TypeScript
-Nella root del progetto, crea tsconfig.json:
 {
   "compilerOptions": {
     "target": "ES2022",
