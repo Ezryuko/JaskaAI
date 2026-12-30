@@ -1,0 +1,17 @@
+- private: true evita la pubblicazione accidentale del pacchetto su npm. Non influisce sulla visibilità del repository GitHub.
+2. Configurazione di TypeScript
+Nella root del progetto, crea tsconfig.json:
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*.ts"]
+}

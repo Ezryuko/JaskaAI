@@ -1,13 +1,13 @@
 {
   "name": "jaskaai",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Personal Developer Agent",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
-  "type": "commonjs",
   "dependencies": {
     "@openai/agents": "^0.25.0",
     "zod": "^4.6.7"
